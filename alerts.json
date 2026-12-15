@@ -4,42 +4,42 @@
  "regions": [
   "IT011"
  ],
- "latestSent": "2026-12-14T09:51:50Z",
- "checkedAt": "2026-12-14T17:15:16Z",
+ "latestSent": "2026-12-15T09:48:13Z",
+ "checkedAt": "2026-12-15T13:28:47Z",
  "alerts": [
   {
-   "id": "2.49.0.0.380.3.IT.261214105150.034",
-   "geo": "IT011",
-   "region": "Marche",
-   "event": "Yellow Fog Warning",
-   "severity": "Moderate",
-   "onset": "2026-12-14T18:00:00Z",
-   "expires": "2026-12-15T05:59:00Z",
-   "sent": "2026-12-14T09:51:50Z",
-   "desc": "Sono previsti fenomeni meteorologici di moderata intensità sulle pianure di veneto ed Emilia-Romagna, aree interne delle Marche. (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
-   "descEn": "Moderate intensity weather phenomena expected on the plains of Veneto and Emilia-Romagna, and in the inland areas of the Marche region. (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
-   "headline": "Allerta Nebbia Giallo per l'Italia - Marche",
-   "areas": [
-    "Marche"
-   ],
-   "zone": ""
-  },
-  {
-   "id": "2.49.0.0.380.3.IT.261214105150.035",
+   "id": "2.49.0.0.380.3.IT.261215104813.029",
    "geo": "IT011",
    "region": "Marche",
    "event": "Yellow Fog Warning",
    "severity": "Moderate",
    "onset": "2026-12-15T18:00:00Z",
    "expires": "2026-12-16T05:59:00Z",
-   "sent": "2026-12-14T09:51:50Z",
-   "desc": "Sono previsti fenomeni meteorologici di moderata intensità sulle pianure di veneto ed Emilia-Romagna, aree interne delle Marche. (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
-   "descEn": "Moderate intensity weather phenomena expected on the plains of Veneto and Emilia-Romagna, and in the inland areas of the Marche region. (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
+   "sent": "2026-12-15T09:48:13Z",
+   "desc": "Sono previsti fenomeni meteorologici di moderata intensità AREE INTERNE E COSTE (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
+   "descEn": "Moderate intensity weather phenomena expected INLAND AREAS AND COASTS (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
    "headline": "Allerta Nebbia Giallo per l'Italia - Marche",
    "areas": [
     "Marche"
    ],
-   "zone": ""
+   "zone": "AREE INTERNE E COSTE"
+  },
+  {
+   "id": "2.49.0.0.380.3.IT.261215104813.030",
+   "geo": "IT011",
+   "region": "Marche",
+   "event": "Yellow Fog Warning",
+   "severity": "Moderate",
+   "onset": "2026-12-16T18:00:00Z",
+   "expires": "2026-12-16T23:59:00Z",
+   "sent": "2026-12-15T09:48:13Z",
+   "desc": "Sono previsti fenomeni meteorologici di moderata intensità AREE INTERNE E COSTE (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
+   "descEn": "Moderate intensity weather phenomena expected INLAND AREAS AND COASTS (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
+   "headline": "Allerta Nebbia Giallo per l'Italia - Marche",
+   "areas": [
+    "Marche"
+   ],
+   "zone": "AREE INTERNE E COSTE"
   }
  ]
 }
