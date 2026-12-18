@@ -5,7 +5,7 @@
   "IT011"
  ],
  "latestSent": "2026-12-17T10:46:33Z",
- "checkedAt": "2026-12-17T22:27:20Z",
+ "checkedAt": "2026-12-18T01:43:51Z",
  "alerts": [
   {
    "id": "2.49.0.0.380.3.IT.261217114632.064",
@@ -15,6 +15,23 @@
    "severity": "Moderate",
    "onset": "2026-12-18T00:00:00Z",
    "expires": "2026-12-18T17:59:00Z",
+   "sent": "2026-12-17T10:46:32Z",
+   "desc": "Sono previsti fenomeni meteorologici di moderata intensità APPENNINI (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
+   "descEn": "Moderate intensity weather phenomena expected APENNINES (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
+   "headline": "Allerta Vento Giallo per l'Italia - Marche",
+   "areas": [
+    "Marche"
+   ],
+   "zone": "APPENNINI"
+  },
+  {
+   "id": "2.49.0.0.380.3.IT.261217114632.065",
+   "geo": "IT011",
+   "region": "Marche",
+   "event": "Yellow Wind Warning",
+   "severity": "Moderate",
+   "onset": "2026-12-19T00:00:00Z",
+   "expires": "2026-12-19T22:59:00Z",
    "sent": "2026-12-17T10:46:32Z",
    "desc": "Sono previsti fenomeni meteorologici di moderata intensità APPENNINI (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
    "descEn": "Moderate intensity weather phenomena expected APENNINES (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
