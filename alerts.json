@@ -4,38 +4,38 @@
  "regions": [
   "IT011"
  ],
- "latestSent": "2026-12-28T08:29:03Z",
- "checkedAt": "2026-12-29T03:38:46Z",
+ "latestSent": "2026-12-29T09:54:20Z",
+ "checkedAt": "2026-12-29T12:22:40Z",
  "alerts": [
   {
-   "id": "2.49.0.0.380.3.IT.261228092902.036",
-   "geo": "IT011",
-   "region": "Marche",
-   "event": "Yellow Fog Warning",
-   "severity": "Moderate",
-   "onset": "2026-12-29T06:00:00Z",
-   "expires": "2026-12-29T09:59:00Z",
-   "sent": "2026-12-28T08:29:03Z",
-   "desc": "Sono previsti fenomeni meteorologici di moderata intensità COSTE (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
-   "descEn": "Moderate intensity weather phenomena expected COASTS (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
-   "headline": "Allerta Nebbia Giallo per l'Italia - Marche",
-   "areas": [
-    "Marche"
-   ],
-   "zone": "COSTE"
-  },
-  {
-   "id": "2.49.0.0.380.3.IT.261228092902.037",
+   "id": "2.49.0.0.380.3.IT.261229105420.025",
    "geo": "IT011",
    "region": "Marche",
    "event": "Yellow Fog Warning",
    "severity": "Moderate",
    "onset": "2026-12-29T18:00:00Z",
-   "expires": "2026-12-30T09:59:00Z",
-   "sent": "2026-12-28T08:29:03Z",
-   "desc": "Sono previsti fenomeni meteorologici di moderata intensità (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
-   "descEn": "Moderate intensity weather phenomena expected (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
+   "expires": "2026-12-31T22:59:00Z",
+   "sent": "2026-12-29T09:54:20Z",
+   "desc": "Sono previsti fenomeni meteorologici di moderata intensità pianura e coste marchigiane. (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
+   "descEn": "Moderate intensity weather phenomena expected the plains and coasts of the Marche region. (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
    "headline": "Allerta Nebbia Giallo per l'Italia - Marche",
+   "areas": [
+    "Marche"
+   ],
+   "zone": ""
+  },
+  {
+   "id": "2.49.0.0.380.3.IT.261229105420.030",
+   "geo": "IT011",
+   "region": "Marche",
+   "event": "Yellow Wind Warning",
+   "severity": "Moderate",
+   "onset": "2026-12-30T06:00:00Z",
+   "expires": "2026-12-31T22:59:00Z",
+   "sent": "2026-12-29T09:54:20Z",
+   "desc": "Sono previsti fenomeni meteorologici di moderata intensità appennino. (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
+   "descEn": "Moderate intensity weather phenomena expected apennines. (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
+   "headline": "Allerta Vento Giallo per l'Italia - Marche",
    "areas": [
     "Marche"
    ],
