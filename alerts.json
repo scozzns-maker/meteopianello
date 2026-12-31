@@ -4,38 +4,21 @@
  "regions": [
   "IT011"
  ],
- "latestSent": "2026-12-30T10:39:30Z",
- "checkedAt": "2026-12-31T03:39:48Z",
+ "latestSent": "2026-12-31T10:59:54Z",
+ "checkedAt": "2026-12-31T12:11:16Z",
  "alerts": [
   {
-   "id": "2.49.0.0.380.3.IT.261230113930.028",
+   "id": "2.49.0.0.380.3.IT.261231115953.060",
    "geo": "IT011",
    "region": "Marche",
    "event": "Yellow Wind Warning",
    "severity": "Moderate",
-   "onset": "2026-12-31T06:00:00Z",
+   "onset": "2026-12-31T09:00:00Z",
    "expires": "2026-12-31T23:59:00Z",
-   "sent": "2026-12-30T10:39:30Z",
-   "desc": "Sono previsti fenomeni meteorologici di moderata intensità appennino, sett. nord sicilia. (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
-   "descEn": "Moderate intensity weather phenomena expected Apennines, northern Sicily. (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
+   "sent": "2026-12-31T10:59:53Z",
+   "desc": "Sono previsti fenomeni meteorologici di moderata intensità (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
+   "descEn": "Moderate intensity weather phenomena expected (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
    "headline": "Allerta Vento Giallo per l'Italia - Marche",
-   "areas": [
-    "Marche"
-   ],
-   "zone": ""
-  },
-  {
-   "id": "2.49.0.0.380.3.IT.261230113930.043",
-   "geo": "IT011",
-   "region": "Marche",
-   "event": "Orange Wind Warning",
-   "severity": "Severe",
-   "onset": "2027-01-01T18:00:00Z",
-   "expires": "2027-01-01T22:59:00Z",
-   "sent": "2026-12-30T10:39:30Z",
-   "desc": "Sono previsti fenomeni meteorologici intensi appennino romagnolo e marchigiano, sett. nord toscana. (DISCLAIMER: \"Le informazioni fornite su METEOALARM per l'Italia riguardano esclusivamente l'intensità e la ricorrenza dei fenomeni, maggiori dettagli sono disponibili su www.meteoam.it. Le informazioni METEOALARM non forniscono la valutazione di impatto sul territorio e non rappresentano i messaggi di Allerta Ufficiali che vengono emessi dal Servizio Nazionale di Protezione Civile https://www.protezionecivile.gov.it\")",
-   "descEn": "Severe weather expected Romagna and Marche Apennines, northwestern Tuscany. (DISCLAIMER: \"Information provided on METEOALARM for Italy regard only the intensity and recurrence of the phenomena, further details can be found at www.meteoam.it. METEOALARM information do not provide the assessment of impact on the territory and they do not represent the Official Alerts messages that are issued by the National Civil Protection Service https://www.protezionecivile.gov.it\")",
-   "headline": "Allerta Vento Arancione per l'Italia - Marche",
    "areas": [
     "Marche"
    ],
